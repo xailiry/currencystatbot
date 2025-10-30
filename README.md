@@ -1,4 +1,4 @@
-# CurrencyStatBot - Telegram бот для криптовалют
+# CurrencyStatBot - Telegram бот для отслеживания курса криптовалют
 
 🤖 Бот для отслеживания курсов криптовалют с Binance API
 
